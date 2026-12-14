@@ -1,0 +1,10 @@
+:root {
+  --bg: #070b1e; --s1: #0b1230; --s2: #10173a; --s3: #161e48; --glow: #16245e;
+  --text: #f3f4f8; --muted: #8d95b5; --amber: #f2a33a; --teal: #1fb5a0; --gold: #d9a04a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { background: var(--bg); color: var(--text); font-family: 'Manrope', system-ui, sans-serif; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+button { font: inherit; cursor: pointer; }
